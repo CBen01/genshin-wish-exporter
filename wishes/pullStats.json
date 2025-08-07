@@ -1,0 +1,128 @@
+{
+  "totalPulls": 1037,
+  "threeStar": 887,
+  "fourStar": 134,
+  "fiveStar": 16,
+  "pullsToFiveStar": [
+    48,
+    72,
+    14,
+    22,
+    32,
+    83,
+    64,
+    84,
+    79,
+    50,
+    78,
+    77,
+    79,
+    66,
+    90,
+    78
+  ],
+  "fiveStarsWithPity": [
+    {
+      "name": "Mualani (5-Star)",
+      "pity": 48,
+      "time": "2024-08-28 08:12:20",
+      "outcome": "won"
+    },
+    {
+      "name": "Dehya (5-Star)",
+      "pity": 72,
+      "time": "2024-09-01 09:06:35",
+      "outcome": "won"
+    },
+    {
+      "name": "Mualani (5-Star)",
+      "pity": 14,
+      "time": "2024-09-17 11:45:49",
+      "outcome": "won"
+    },
+    {
+      "name": "Kinich (5-Star)",
+      "pity": 22,
+      "time": "2024-09-21 14:06:21",
+      "outcome": "won"
+    },
+    {
+      "name": "Xilonen (5-Star)",
+      "pity": 32,
+      "time": "2024-10-11 09:32:00",
+      "outcome": "won"
+    },
+    {
+      "name": "Citlali (5-Star)",
+      "pity": 83,
+      "time": "2025-01-01 09:01:12",
+      "outcome": "won"
+    },
+    {
+      "name": "Qiqi (5-Star)",
+      "pity": 64,
+      "time": "2025-01-01 09:02:26",
+      "outcome": "lost"
+    },
+    {
+      "name": "Mavuika (5-Star)",
+      "pity": 84,
+      "time": "2025-01-01 09:03:59",
+      "outcome": "guaranteed"
+    },
+    {
+      "name": "Furina (5-Star)",
+      "pity": 79,
+      "time": "2025-03-04 18:01:49",
+      "outcome": "won"
+    },
+    {
+      "name": "Jean (5-Star)",
+      "pity": 50,
+      "time": "2025-03-10 16:47:09",
+      "outcome": "lost"
+    },
+    {
+      "name": "Furina (5-Star)",
+      "pity": 78,
+      "time": "2025-03-10 16:49:02",
+      "outcome": "guaranteed"
+    },
+    {
+      "name": "Mona (5-Star)",
+      "pity": 77,
+      "time": "2025-04-01 16:18:11",
+      "outcome": "lost"
+    },
+    {
+      "name": "Escoffier (5-Star)",
+      "pity": 79,
+      "time": "2025-05-07 06:34:37",
+      "outcome": "guaranteed"
+    },
+    {
+      "name": "Keqing (5-Star)",
+      "pity": 66,
+      "time": "2025-06-18 04:02:05",
+      "outcome": "lost"
+    },
+    {
+      "name": "Skirk (5-Star)",
+      "pity": 90,
+      "time": "2025-06-24 15:14:59",
+      "outcome": "guaranteed"
+    },
+    {
+      "name": "Ineffa (5-Star)",
+      "pity": 78,
+      "time": "2025-07-30 19:36:14",
+      "outcome": "won"
+    }
+  ],
+  "fiftyFifty": {
+    "won": 8,
+    "lost": 4,
+    "guaranteed": 4
+  },
+  "currentPity": 21
+}
